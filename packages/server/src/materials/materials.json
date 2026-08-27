@@ -1,0 +1,23 @@
+[
+  { "name": "6061-T6",   "category": "metal",   "E": 68900,  "nu": 0.33, "density": 2.70, "yield": 276, "aliases": ["AL6061", "铝6061"] },
+  { "name": "7075-T6",   "category": "metal",   "E": 71700,  "nu": 0.33, "density": 2.81, "yield": 503, "aliases": ["AL7075", "航空铝"] },
+  { "name": "5052-H32",  "category": "metal",   "E": 70300,  "nu": 0.33, "density": 2.68, "yield": 193, "aliases": ["AL5052"] },
+  { "name": "AISI 1045", "category": "metal",   "E": 205000, "nu": 0.29, "density": 7.85, "yield": 530, "aliases": ["45钢", "S45C"] },
+  { "name": "Q235",      "category": "metal",   "E": 200000, "nu": 0.30, "density": 7.85, "yield": 235, "aliases": ["A3钢"] },
+  { "name": "40Cr",      "category": "metal",   "E": 211000, "nu": 0.28, "density": 7.85, "yield": 785, "aliases": [] },
+  { "name": "AISI 304",  "category": "metal",   "E": 193000, "nu": 0.29, "density": 8.00, "yield": 215, "aliases": ["SUS304", "304不锈钢"] },
+  { "name": "AISI 316",  "category": "metal",   "E": 193000, "nu": 0.28, "density": 8.00, "yield": 205, "aliases": ["SUS316", "316不锈钢"] },
+  { "name": "Ti-6Al-4V", "category": "metal",   "E": 113800, "nu": 0.34, "density": 4.43, "yield": 880, "aliases": ["TC4", "钛合金"] },
+  { "name": "C36000",    "category": "metal",   "E": 97000,  "nu": 0.31, "density": 8.50, "yield": 310, "aliases": ["易切削黄铜"] },
+  { "name": "T2",        "category": "metal",   "E": 110000, "nu": 0.34, "density": 8.94, "yield": 70,  "aliases": ["紫铜", "纯铜"] },
+  { "name": "AZ91D",     "category": "metal",   "E": 45000,  "nu": 0.35, "density": 1.81, "yield": 160, "aliases": ["镁合金"] },
+  { "name": "HT200",     "category": "metal",   "E": 105000, "nu": 0.26, "density": 7.20, "yield": 200, "aliases": ["灰铸铁"] },
+  { "name": "QT450-10",  "category": "metal",   "E": 169000, "nu": 0.27, "density": 7.10, "yield": 310, "aliases": ["球墨铸铁"] },
+  { "name": "ABS",       "category": "plastic", "E": 2300,   "nu": 0.35, "density": 1.05, "yield": 40,  "aliases": [] },
+  { "name": "PC",        "category": "plastic", "E": 2400,   "nu": 0.37, "density": 1.20, "yield": 62,  "aliases": ["聚碳酸酯"] },
+  { "name": "PA66",      "category": "plastic", "E": 2800,   "nu": 0.39, "density": 1.14, "yield": 80,  "aliases": ["尼龙66"] },
+  { "name": "POM",       "category": "plastic", "E": 2900,   "nu": 0.35, "density": 1.41, "yield": 65,  "aliases": ["赛钢", "Delrin"] },
+  { "name": "PEEK",      "category": "plastic", "E": 3600,   "nu": 0.38, "density": 1.30, "yield": 100, "aliases": [] },
+  { "name": "PMMA",      "category": "plastic", "E": 3000,   "nu": 0.37, "density": 1.18, "yield": 70,  "aliases": ["亚克力", "有机玻璃"] },
+  { "name": "PP",        "category": "plastic", "E": 1500,   "nu": 0.42, "density": 0.91, "yield": 33,  "aliases": ["聚丙烯"] }
+]

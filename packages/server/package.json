@@ -1,0 +1,28 @@
+{
+  "name": "@caliper/server",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "fixtures": "tsx test/fixtures/generate.ts"
+  },
+  "dependencies": {
+    "@fastify/cors": "^11.2.0",
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "fastify": "^5.9.0",
+    "iconv-lite": "^0.7.3",
+    "opencascade.js": "2.0.0-beta.b5ff984",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^26.0.1",
+    "tsx": "^4.22.4",
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.9"
+  }
+}

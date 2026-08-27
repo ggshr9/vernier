@@ -1,0 +1,6 @@
+node_modules/
+dist/
+data/
+*.log
+example_files/
+packages/server/test-output/

@@ -1,0 +1,10 @@
+{
+  "name": "caliper",
+  "private": true,
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "dev": "pnpm --filter @caliper/server dev",
+    "test": "pnpm --filter @caliper/server test",
+    "build": "pnpm -r build"
+  }
+}
